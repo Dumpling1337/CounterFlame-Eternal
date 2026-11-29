@@ -1,36 +1,31 @@
 # CounterFlame Eternal
 
-Modded IPA for CounterFlame (iOS). Cracked + new features.
+Cracked mod for CounterFlame (iOS) with additional features.
 
 ## Features
 
-- **All VIP features unlocked** — ECDSA license bypass, no key needed
-- **Auto-Win** — trigger round win instantly (no anticheat)
-- **Noclip / Fly** — walk through walls, fly around the map
-- **Modern overlay panel** — native iOS floating UI with dark glass theme
-- **Full rebrand** — renamed from kurian to Eternal throughout
+### Cracked (kurian.dylib)
+- All VIP features unlocked
+- License validation bypassed
+- Aimbot, Ragebot, Silent Aim, Triggerbot
+- ESP, BunnyHop, Butterfly knife
+- Inventory Unlock, Skin system
+- Device ID spoof, ACTk bypass
+- 5-finger tap to open menu
 
-## Existing Features (from original mod)
-
-Aimbot, Ragebot, Silent Aim, Triggerbot, ESP, BunnyHop, Butterfly Knife, Inventory Unlock, Skin Changer, Device ID Spoof, ACTk Bypass
+### Added (eternal.dylib)
+- **Win Round** — trigger instant round victory
+- **Auto Win** — automatically win every round
+- **Noclip** — fly through walls
 
 ## Install
 
-1. Download `CounterFlame_Eternal.ipa` from [Releases](../../releases)
-2. Sideload via ESign / TrollStore / AltStore
-3. Launch — all features unlocked, no license key
+1. Download all 5 parts
+2. Combine: `cat CounterFlame_Eternal.part_* > CounterFlame_Eternal.ipa`
+3. Install via ESign / TrollStore / Sideloadly
 
-## In-Game
-
-- **5-finger tap** opens the main mod menu (aimbot, ESP, skins, etc.)
-- **Purple ⚡ button** (right side of screen) opens the Eternal panel
-  - 🏆 **WIN ROUND** — instantly win the current round
-  - 👻 **NOCLIP** — toggle noclip on/off
-
-## Technical
-
-- Target: iOS 15.0+, arm64
-- Game: CounterFlame 1.4.1 (build 7) — Unity IL2CPP
-- `kurian.dylib` — cracked original mod (22 binary patches)
-- `eternal.dylib` — new feature dylib (IL2CPP runtime + native iOS overlay)
-- Load chain: main exe → kurian.dylib (LC_LOAD_DYLIB) + eternal.dylib (injected LC_LOAD_DYLIB)
+## v2 Fixes
+- Game no longer crashes on launch (delayed init)
+- Touch passthrough — game input works with overlay active
+- All original cracked features preserved
+- Redesigned dark glass UI with module cards
